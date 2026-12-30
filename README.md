@@ -6,9 +6,9 @@ This project is part of my **Day 36 DevOps Challenge: Dockerize a Full Applicati
 
 ## 🎮 Game Preview
 
-![Neon Drive Gameplay](screenshots/gameplay.png)
+![Neon Drive Gameplay](<img width="1056" height="922" alt="image" src="https://github.com/user-attachments/assets/5ec2924a-5140-4b09-bf73-14463946ff10" />
+)
 
-*Add your final game screenshot at `screenshots/gameplay.png` to display it here.*
 
 ## ✨ Features
 
@@ -60,7 +60,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <https://github.com/usmanafzal26/dockerized-car-racing-game.git>
+git clone https://github.com/usmanafzal26/dockerized-car-racing-game.git
 ```
 
 ```bash
