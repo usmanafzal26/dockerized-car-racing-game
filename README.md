@@ -6,8 +6,8 @@ This project is part of my **Day 36 DevOps Challenge: Dockerize a Full Applicati
 
 ## 🎮 Game Preview
 
-![Neon Drive Gameplay](<img width="1056" height="922" alt="image" src="https://github.com/user-attachments/assets/5ec2924a-5140-4b09-bf73-14463946ff10" />
-)
+<img width="1056" height="922" alt="image" src="https://github.com/user-attachments/assets/a8ab630d-fe9e-4aaa-b239-5d0960a65026" />
+
 
 
 ## ✨ Features
