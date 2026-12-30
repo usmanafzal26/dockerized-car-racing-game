@@ -1,0 +1,9 @@
+services:
+  car-racing-game:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: neon-drive
+    ports:
+      - "8081:80"
+    restart: unless-stopped

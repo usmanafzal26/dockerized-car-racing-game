@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #080d19;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #00e5ff;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #aaa;
+    margin: 8px 0 20px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #172238;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.game-area {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+    border: 3px solid #00e5ff;
+    border-radius: 12px;
+    background: #242a35;
+}
+
+.road {
+    position: absolute;
+    inset: 0;
+    background: #303640;
+    overflow: hidden;
+}
+
+.lane {
+    position: absolute;
+    top: -100%;
+    height: 200%;
+    width: 5px;
+    background: repeating-linear-gradient(
+        to bottom,
+        white 0px,
+        white 45px,
+        transparent 45px,
+        transparent 90px
+    );
+    opacity: 0.7;
+}
+
+.lane-one {
+    left: 33.33%;
+}
+
+.lane-two {
+    left: 66.66%;
+}
+
+.player-car,
+.enemy-car {
+    position: absolute;
+    width: 48px;
+    height: 85px;
+    border-radius: 12px 12px 8px 8px;
+    border: 3px solid white;
+    z-index: 2;
+}
+
+.player-car {
+    bottom: 25px;
+    left: calc(50% - 24px);
+    background: #00d9ff;
+    box-shadow: 0 0 15px #00d9ff;
+}
+
+.enemy-car {
+    background: #ff3155;
+    box-shadow: 0 0 12px #ff3155;
+}
+
+.car-window {
+    width: 28px;
+    height: 20px;
+    margin: 10px auto;
+    border-radius: 5px;
+    background: #172238;
+}
+
+.game-message {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 20px;
+}
+
+.game-message.hidden {
+    display: none;
+}
+
+.game-message h2 {
+    color: #00e5ff;
+    font-size: 28px;
+}
+
+.game-message p {
+    color: #ddd;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 13px 22px;
+    background: #00d9ff;
+    color: #07111e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #fff;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.controls button {
+    flex: 1;
+}
+
+.instructions {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .game-container {
+        padding: 10px;
+    }
+
+    .game-area {
+        height: 65vh;
+        min-height: 400px;
+    }
+}

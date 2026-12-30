@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Drive - Car Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <header>
+            <h1>NEON DRIVE</h1>
+            <p>Highway Racing Challenge</p>
+        </header>
+
+        <section class="game-info">
+            <div>Score: <span id="score">0</span></div>
+            <div>Best: <span id="best">0</span></div>
+        </section>
+
+        <section class="game-area" id="gameArea">
+            <div class="road" id="road">
+                <div class="lane lane-one"></div>
+                <div class="lane lane-two"></div>
+
+                <div class="player-car" id="playerCar">
+                    <div class="car-window"></div>
+                </div>
+            </div>
+
+            <div class="game-message" id="gameMessage">
+                <h2 id="messageTitle">Ready to Race?</h2>
+                <p id="messageText">Avoid traffic and beat your high score!</p>
+                <button id="startButton">START GAME</button>
+            </div>
+        </section>
+
+        <div class="controls">
+            <button id="leftButton">◀ LEFT</button>
+            <button id="rightButton">RIGHT ▶</button>
+        </div>
+
+        <p class="instructions">
+            Use ← and → arrow keys to control your car.
+            Press Space to pause.
+        </p>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
